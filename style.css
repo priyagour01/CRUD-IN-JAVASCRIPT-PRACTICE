@@ -1,0 +1,144 @@
+/* 🌐 General Layout */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f6fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* 🧱 Main Container */
+.container {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 800px;
+}
+
+h2 {
+  text-align: center;
+  color: #2f3640;
+}
+
+/* 🧾 Form Design */
+.form-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.form-box input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 180px;
+  transition: 0.3s;
+}
+
+.form-box input:focus {
+  border-color: #0984e3;
+  outline: none;
+  box-shadow: 0 0 5px rgba(9,132,227,0.5);
+}
+
+/* 🔍 Search Area */
+.search-area {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.search-area input {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 50%;
+}
+
+.btn {
+  padding: 8px 12px;
+  background: #0984e3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #74b9ff;
+}
+
+.reset {
+  background: #636e72;
+}
+
+.reset:hover {
+  background: #b2bec3;
+}
+
+/* 📋 Table Design */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+table th {
+  background: #0984e3;
+  color: white;
+  padding: 10px;
+}
+
+table td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+  background: #dfe6e9;
+}
+
+table button {
+  padding: 5px 8px;
+  margin: 2px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+table button:nth-child(1) {
+  background: #00b894;
+  color: white;
+}
+
+table button:nth-child(2) {
+  background: #d63031;
+  color: white;
+}
+
+/* ❌ No Data Message */
+#noDataMsg {
+  text-align: center;
+  margin-top: 10px;
+  color: #d63031;
+  font-weight: bold;
+  display: none;
+}
+
+/* 📱 Responsive */
+@media screen and (max-width: 600px) {
+  .form-box input {
+    width: 100%;
+  }
+  .search-area input {
+    width: 100%;
+  }
+}
